@@ -1,0 +1,1 @@
+Task-1249. Maxima tutorials. Word problems
